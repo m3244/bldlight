@@ -1,19 +1,16 @@
-This tool allows setting backlight level of A4TECH wired mouse (USB connected), e.g. A4TECH V7M, A60 etc.
+tool to setting backlight level of A4TECH wired mouse
 
-bldlight is fork of maxmati/a4tech-bloody-linux-driver. Goals of it are personal needs(have pet project, add support of author's mouse), clear code base and improve UX.
+it is fork of **[maxmati/a4tech-bloody-linux-driver](https://github.com/maxmati/a4tech-bloody-linux-driver)**. purposes are more simple using(migration to unix-like utility) and installation(less dependencies), more supported mouses and more clear code base.
 
-Differences by original repository:
+differences by original repository in using:
 1. compiling with only make(without CMake)
 2. add support of Bloody A60
 
-Planned improves:
-1. migrating to C
+planned improves:
+1. migration to unix-like style of utility
 2. add install script and using without sudo
-3. realize classic use style with arguments, without capturing input
-4. add setting sensitivity
 
-Problems:
-1. settings are cleaning after reconnecting mouse
+settings are working only in current session
 
 ## Ubuntu 24.04 requirements
 
